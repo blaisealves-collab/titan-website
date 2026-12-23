@@ -109,3 +109,5 @@ h2{text-transform:uppercase;letter-spacing:-.03em;font-size:clamp(34px,5.4vw,80p
 .greviews{display:flex;gap:40px;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:18px}.greviews blockquote{flex:0 0 min(400px,84vw);scroll-snap-align:start;border-top:3px solid var(--ink);padding-top:20px}.greviews p{margin:12px 0 18px;font-size:18px}.greviews cite{display:flex;gap:12px;align-items:center}.greviews cite img{width:40px;height:40px}.greviews small{display:block;font-weight:400;color:#625d54}.src{margin:18px 0 0;font-size:15px;color:#625d54}
 .adrow .tile{height:clamp(300px,42vw,620px)}.adrow .tile b{font-size:clamp(28px,3.5vw,56px)}@media(max-width:720px){.adrow .tile{height:76vw}}.tile.adult img{object-position:50% 34%}
 @media(max-width:720px){.bar{grid-template-columns:1fr 1fr 1.9fr 1fr}}
+/* A program box is visible even before its photo arrives. */
+.tile{background:#2b2926}
