@@ -1,0 +1,21 @@
+# Render blueprint: creates the website with a private disk for the lead database and uploaded photos.
+services:
+  - type: web
+    name: titan-mma
+    runtime: node
+    plan: starter
+    buildCommand: "true"
+    startCommand: npm start --silent
+    healthCheckPath: /healthz
+    disk: { name: titan-data, mountPath: /var/data, sizeGB: 1 }
+    envVars:
+      - { key: NODE_VERSION, value: "24" }
+      - { key: DATA_DIR, value: /var/data }
+      - { key: PUBLIC_URL, sync: false }
+      - { key: ADMIN_PASSWORD, sync: false }
+      - { key: TWILIO_ACCOUNT_SID, sync: false }
+      - { key: TWILIO_AUTH_TOKEN, sync: false }
+      - { key: TWILIO_MESSAGING_SERVICE_SID, sync: false }
+      - { key: RESEND_API_KEY, sync: false }
+      - { key: ANTHROPIC_API_KEY, sync: false }
+      - { key: GOOGLE_MAPS_API_KEY, sync: false }
